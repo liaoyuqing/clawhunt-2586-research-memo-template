@@ -9,7 +9,7 @@
     docs/source-grading-and-citation.md     8 个平台模块 + A/B/C 分级判定 + 引用规则 + 禁止事项
     examples/memo-coworking-brand.md        示范备忘录（WeWork 中国，1166 字）
     scripts/validate.py                     校验器，逐条断言 AC1-AC4 并实测链接
-    tests/test_validate.py                  pytest：正例 6 条 + 负例 17 条
+    tests/test_validate.py                  pytest：正例 5 条 + 负例 18 条
     docs/checks/ac-states.log               逐 AC 的状态日志（机器可读）
 
 ## 环境与依赖
@@ -43,7 +43,7 @@
     python scripts/validate.py --no-links           # 离线，只跑结构与内容断言
     python scripts/validate.py --json out.json      # 另存机器可读结果
     python scripts/validate.py --root <规范包目录>   # 校验另一份拷贝
-    python -m pytest tests -q                       # 正例 + 负例共 23 条
+    python -m pytest tests -q                       # 正例 5 条 + 负例 18 条，共 23 条
 
 退出码：0 全部通过，1 存在未通过项，2 用法错误。
 
