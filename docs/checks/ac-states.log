@@ -1,0 +1,19 @@
+AC	STATE_ITEM	EXPECTED	ACTUAL	EVIDENCE
+AC1	一级章节数量	5	5	scripts/validate.py AC1.1 PASS
+AC1	一级章节顺序	①②③④⑤	①②③④⑤	scripts/validate.py AC1.2 PASS
+AC1	做法下环节小节	6	6	scripts/validate.py AC1.3 PASS
+AC2	登记表表头	编号,标题,发布方,发布日期,访问日期,来源类型,来源等级,链接	一致	scripts/validate.py AC2.1 PASS
+AC2	每行列宽	8	8	scripts/validate.py AC2.2 PASS
+AC2	来源等级取值	A/B/C	A/B/C	scripts/validate.py AC2.4 PASS
+AC2	A+B 级条数	>=5	8	scripts/validate.py AC2.8 PASS
+AC3	平台模块名称	8	8	scripts/validate.py AC3.1 PASS
+AC3	三级判定标准	A/B/C	A/B/C	scripts/validate.py AC3.2 PASS
+AC3	什么算与什么不算	每级均给出	每级均给出	scripts/validate.py AC3.3 PASS
+AC4	示范备忘录章节	5	5	scripts/validate.py AC4.1 PASS
+AC4	示范备忘录环节	6	6	scripts/validate.py AC4.2 PASS
+AC4	示范备忘录字数	800-1200	1166	scripts/validate.py AC4.3 PASS
+AC4	借鉴点映射模块	命中 8 项清单	4/4 命中	scripts/validate.py AC4.5 PASS
+AC4	借鉴点来源编号	每条均带	4/4 均带	scripts/validate.py AC4.7 PASS
+AC4	引用编号存在性	全部存在	5/5 存在	scripts/validate.py AC4.10 PASS
+AC4	A+B 级引用条数	>=5	5	scripts/validate.py AC4.11 PASS
+AC4	链接可打开	200/301/302/403	9/9 通过	scripts/validate.py LINK.S1-S9 PASS
